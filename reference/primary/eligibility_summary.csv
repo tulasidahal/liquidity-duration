@@ -1,0 +1,4 @@
+scope,segments,clock_steps,unknown,low_min,low_max,episodes_min,episodes_max,max_longest_lower,max_longest_upper
+first_to_cutoff,464,483056,109222,92805,202027,46763,106640,32,1840
+first_to_last_positive,464,479644,105810,92805,198615,46763,104922,32,1816
+last_positive_plus20,464,481041,107207,92805,200012,46763,105630,32,1836

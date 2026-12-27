@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: liquidity-duration-semimarkov
+Version: 1.0.0
+Author: Tulasi Dahal, Kishor Basyal
+Requires-Python: >=3.12
+Requires-Dist: numpy==2.3.5
+Requires-Dist: pandas==2.2.3
+Requires-Dist: matplotlib==3.10.8
+Requires-Dist: Pillow==13.0.0
+Requires-Dist: scipy==1.17.0
+Provides-Extra: dev
+Requires-Dist: pytest<10,>=8; extra == "dev"
+Requires-Dist: ruff==0.17.8; extra == "dev"

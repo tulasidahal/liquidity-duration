@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated manuscript separately."
+title: "Liquidity duration and shared-history recovery bounds"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Dahal
+    given-names: Tulasi
+    affiliation: Volcus Soft, Bhaktapur, Nepal
+    orcid: https://orcid.org/0009-0006-4883-3951
+  - family-names: Basyal
+    given-names: Kishor
+    affiliation: Volcus Soft, Bhaktapur, Nepal
+    orcid: https://orcid.org/0009-0006-3232-6648

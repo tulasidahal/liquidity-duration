@@ -1,0 +1,44 @@
+{
+  "train_end": "2023-12-31",
+  "validation_end": "2024-12-31",
+  "test_start": "2025-01-01",
+  "test_end": "2026-11-24",
+  "window": 60,
+  "thin_quantile": 0.2,
+  "recovery_sessions": 1,
+  "horizons": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "max_duration": 60,
+  "models": [
+    "markov",
+    "semi_markov"
+  ],
+  "symbols": [],
+  "activity": "quantity",
+  "simulation_reps": 0,
+  "bootstrap_reps": 1000,
+  "seed": 2027,
+  "min_positive": 10,
+  "observation_mode": "observed_positive",
+  "persistence": [
+    1,
+    3,
+    5
+  ],
+  "block_lengths": [
+    10,
+    20,
+    40,
+    60
+  ],
+  "missing_ratios": [
+    0.5,
+    2.0
+  ],
+  "forward_maxiter": 80,
+  "fit_likelihood": true
+}

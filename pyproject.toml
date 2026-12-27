@@ -1,0 +1,17 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="liquidity-duration-semimarkov"
+version="1.0.0"
+requires-python=">=3.12"
+dynamic=["dependencies"]
+authors=[{name="Tulasi Dahal"},{name="Kishor Basyal"}]
+[tool.setuptools.dynamic]
+dependencies={file=["requirements.txt"]}
+[tool.setuptools.package-data]
+liquidity_duration=["filter.cpp"]
+[project.optional-dependencies]
+dev=["pytest>=8,<10","ruff==0.17.8"]
+[tool.ruff.lint]
+select=["F","I","E9"]
